@@ -1,0 +1,118 @@
+Unit Testing Plan for Selenium WebDriver Test Suite
+
+1. Test Objectives and Scope
+
+    Objective:
+    - To verify the correctness and visual consistency of the profile page using Selenium WebDriver.
+    
+    Scope:
+    - This test plan covers UI and functional tests for the profile page, ensuring elements such as headings, images, and font properties meet specified criteria.
+
+2. Testing Approach
+
+    Approach:
+        - Perform automated whitebox testing using Selenium WebDriver and Mocha framework to validate the internal logic and visual appearance of the profile page.
+
+3. Test Cases
+
+    Data Retrieval
+
+    - Test Case 1: Page has h1 elements
+        - Objective:
+            - Verify that the profile page contains at least one h1 element.
+        - Acceptance Criteria:
+            - The test should return at least one h1 element.
+
+    - Test Case 2: Page first h1 element font-size at least 30px
+        - Objective:
+            - Verify that the first h1 element has a font-size of at least 30px.
+        - Acceptance Criteria:
+            - The font-size should be at least 30px.
+
+    - Test Case 3: Page h1 margin-top is at least 30px
+        - Objective:
+            - Verify that the first h1 element has a margin-top of at least 30px.
+        - Acceptance Criteria:
+            - The margin-top should be at least 30px.
+
+    - Test Case 4: Page h1 margin-bottom is at least 30px
+        - Objective:
+            - Verify that the first h1 element has a margin-bottom of at least 30px.
+        - Acceptance Criteria:
+            - The margin-bottom should be at least 30px.
+
+    - Test Case 5: Page h1 font-family is not equal to Times New Roman
+        - Objective:
+            - Verify that the first h1 element does not use "Times New Roman" as its font-family.
+        - Acceptance Criteria:
+            - The font-family should not be "Times New Roman".
+
+    - Test Case 6: Page body font-family is Gill Sans
+        - Objective:
+            - Verify that the body element uses "Gill Sans" as its font-family.
+        - Acceptance Criteria:
+            - The font-family should include "Gill Sans".
+
+    - Test Case 7: Page image is at least 200 height
+        - Objective:
+            - Verify that the image element has a height of at least 200 pixels.
+        - Acceptance Criteria:
+            - The height should be at least 200 pixels.
+
+    - Test Case 8: Page image is at least 200 width
+        - Objective:
+            - Verify that the image element has a width of at least 200 pixels.
+        - Acceptance Criteria:
+            - The width should be at least 200 pixels.
+
+    - Test Case 9: Page main content is center text-aligned
+        - Objective:
+            - Verify that the main content is center-aligned.
+        - Acceptance Criteria:
+            - The text-align property should be "center".
+
+    - Test Case 10: Page section elements have at least 20px margin-bottom
+        - Objective:
+            - Verify that section elements have a margin-bottom of at least 20px.
+        - Acceptance Criteria:
+            - The margin-bottom should be at least 20px.
+
+    - Test Case 11: Page h2 have at least 10px margin-bottom
+        - Objective:
+            - Verify that h2 elements have a margin-bottom of at least 10px.
+        - Acceptance Criteria:
+            - The margin-bottom should be at least 10px.
+
+    - Test Case 12: Page li has list-style-type none
+        - Objective:
+            - Verify that li elements have a list-style-type of "none".
+        - Acceptance Criteria:
+            - The list-style-type should be "none".
+
+4. Test Environment
+
+    Environment:
+    - Use a development environment with appropriate tools for automated UI testing:
+        - Selenium WebDriver
+        - Mocha
+        - Chai
+        - Node.js
+
+5. Execution and Reporting
+
+    Execution:
+    - Execute test cases using the Mocha automated testing framework.
+    - Utilize Selenium WebDriver to interact with and validate the profile page's UI elements.
+
+    Reporting:
+    - Log test results, including pass/fail status in the console.
+
+6. Schedule
+
+    Timeline:
+    - Complete UI testing within the development phase, parallel to coding activities.
+    - Ensure tests are run continuously with each build and before major releases.
+
+---
+
+This test plan outlines the steps and criteria necessary to validate the visual and functional aspects of the profile page using automated UI testing. By following this plan, we can ensure the profile page meets the specified requirements and functions correctly across different scenarios.

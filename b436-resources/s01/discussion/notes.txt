@@ -1,0 +1,47 @@
+Disclaimer: These notes were given after the quiz.
+
+A QA:
+- Plans for testing strategies
+- Create test cases based on requirements
+- Run tests manually or through automation
+- Identify, document or report software defects
+- Develop and maintain automated test scripts
+- Create and Maintain documentation related to all of the tasks mentioned
+
+Here are the main roles of a QA Tester in SDLC:
+
+- Business Alignment
+    - Is software aligned with the business goals?
+- Quality Assurance
+    - Is the software in good quality and free from defects?
+- Enhancing Usability
+    - Is the software user-friendly?
+
+- Business analysts - gather and analyze business needs > they transform them into requirements specifications
+- QA Testers - meticulously evaluate these requirements > align user expectations and business objectives
+
+QA is not just any tester, the QA ensures the quality of the whole application
+Benefits:
+- Ensures Reliability - identify bugs before deployment, reduces potential app failures
+- Improve Quality - enhances UX, less issues, more features
+- Reduce Costs - Early detection of bugs, reduces cost of fixing them in later more complicated stages
+
+What is Mocha?
+Mocha is a JS testing framework that provides a simple and flexible way to write test scripts
+    - It lets us define
+        - Test Suites
+        - Test Cases
+        - Assertions
+
+Chai is an assertion library for JS, that provides a variety of assertion methods for testing your code. More commonly used with Mocha
+
+
+- Test Suites - group of test cases
+- Test Cases - individual Test of specific functionality or component
+- Assertions - verifies the expected behavior of your code
+
+
+Assert uses assert-dot notation that node js has
+//assert.equal(x,2,"x is equal to 2")
+Expect uses chainable language to construct assertions
+//expect(x).to.equal(2)

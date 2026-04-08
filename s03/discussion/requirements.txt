@@ -1,0 +1,103 @@
+Requirements Analysis for Simple API based on Test Suite
+
+1. Project Overview
+
+Purpose:
+The purpose of the application is to provide a profile page with specific design requirements and to test these requirements using automated UI testing.
+
+2. Functional Requirements
+
+Description:
+    The profile page should meet specific design criteria tested through automated Selenium tests. The page should include:
+    - At least one `h1` element.
+    - `h1` element with a minimum font size of 30px.
+    - `h1` element with a minimum top and bottom margin of 30px.
+    - `h1` element with a font family not equal to "Times New Roman".
+    - `body` element with a font family including "Gill Sans".
+    - Image elements with minimum dimensions of 200px by 200px.
+    - `main` content element with center-aligned text.
+    - `section` elements with a bottom margin of at least 20px.
+    - `h2` elements with a bottom margin of at least 10px.
+    - `li` elements with `list-style-type` set to "none".
+
+3. Technical Requirements
+
+    Description:
+    The application should be tested using Node.js and Selenium WebDriver with the following dependencies:
+       - "chai": "^4.3.10",
+       - "geckodriver": "^4.2.1",
+       - "mocha": "^10.2.0",
+       - "selenium-webdriver": "^4.16.0"
+
+    - The Selenium tests should be run in a headless Firefox browser to verify the UI and UX requirements.
+
+4. Acceptance Criteria
+
+    Page Elements:
+
+    - Presence of `h1` Elements:
+        - Test:
+            - Verify that the page contains at least one `h1` element.
+        - Acceptance Criteria:
+            - The test should pass if at least one `h1` element is found.
+
+    - `h1` Element Font Size:
+        - Test:
+            - Verify that the first `h1` element has a font size of at least 30px.
+        - Acceptance Criteria:
+            - The test should pass if the font size of the first `h1` element is at least 30px.
+
+    - `h1` Element Margins:
+        - Test:
+            - Verify that the first `h1` element has a top and bottom margin of at least 30px.
+        - Acceptance Criteria:
+            - The test should pass if the top and bottom margins of the first `h1` element are at least 30px.
+
+    - `h1` Element Font Family:
+        - Test:
+            - Verify that the first `h1` element's font family is not "Times New Roman".
+        - Acceptance Criteria:
+            - The test should pass if the font family of the first `h1` element is not "Times New Roman".
+
+    - `body` Element Font Family:
+        - Test:
+            - Verify that the `body` element's font family includes "Gill Sans".
+        - Acceptance Criteria:
+            - The test should pass if the font family of the `body` element includes "Gill Sans".
+
+    - Image Dimensions:
+        - Test:
+            - Verify that images on the page have a minimum height and width of 200px.
+        - Acceptance Criteria:
+            - The test should pass if the height and width of the images are at least 200px.
+
+    - `main` Element Text Alignment:
+        - Test:
+            - Verify that the `main` content element has text aligned to the center.
+        - Acceptance Criteria:
+            - The test should pass if the text alignment of the `main` element is center.
+
+    - `section` Element Margins:
+        - Test:
+            - Verify that `section` elements have a bottom margin of at least 20px.
+        - Acceptance Criteria:
+            - The test should pass if the bottom margin of `section` elements is at least 20px.
+
+    - `h2` Element Margins:
+        - Test:
+            - Verify that `h2` elements have a bottom margin of at least 10px.
+        - Acceptance Criteria:
+            - The test should pass if the bottom margin of `h2` elements is at least 10px.
+
+    - `li` Element List Style:
+        - Test:
+            - Verify that `li` elements have a `list-style-type` of "none".
+        - Acceptance Criteria:
+            - The test should pass if the `list-style-type` of `li` elements is "none".
+
+5. Constraints and Assumptions:
+
+    - The application assumes that the profile page is a static HTML page located in the `src` directory.
+    - The tests assume that the Selenium WebDriver is configured correctly to run in a headless Firefox browser.
+    - The design and layout criteria are based on the provided CSS properties and values.
+    - The development and testing are constrained by the available time and resources.

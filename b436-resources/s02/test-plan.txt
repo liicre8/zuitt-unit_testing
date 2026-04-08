@@ -1,0 +1,137 @@
+Unit Testing Plan
+
+1. Test Objectives and Scope
+    - Objective:
+        - To verify the correctness of individual units or components of the Simple API application.
+    - Scope:
+        - Unit testing will cover all individual functions within the application, including routes for retrieving data, adding data, updating data, and deleting data.
+    
+2. Testing Approach
+    - Approach: 
+    Perform test-driven development to examine the internal logic and structure of each function.
+
+3. Test Cases
+    Data Retrieval
+
+        Test Case 1: Successful Data Retrieval returns 200 status code
+            Objective: 
+                - Verify that the data retrieval route returns the correct status code and response.
+            Acceptance Criteria:
+                - The endpoint should return a 200 status code.
+
+        Test Case 2: Successful Data Retrieval returns an array
+            Objective: 
+                - Verify that the data retrieval route returns the correct status response.
+            Acceptance Criteria:
+                - The response body should be an array.
+
+    Adding Data
+
+        Test Case 3: Successful Request with Complete Input
+            Objective: 
+                - Verify that data can be added with complete input.
+            Acceptance Criteria:
+                - The endpoint should return a 201 status code.
+
+        Test Case 4: Missing 'name' Field returns 400 status code
+            Objective: 
+                - Verify the response when the 'name' field is missing.
+            Acceptance Criteria:
+                - The endpoint should return a 400 status code.
+
+        Test Case 5: Missing 'name' Field returns message
+            Objective: 
+                - Verify the response when the 'name' field is missing.
+            Acceptance Criteria:
+                - The response message should be: "Incomplete Input: No Name"
+            
+        Test Case 6: Missing 'description' Field  returns 400 status code
+            Objective: 
+                - Verify the response when the 'description' field is missing.
+            Acceptance Criteria:
+                - The endpoint should return a 400 status code.
+
+        Test Case 7: Missing 'description' Field  returns message
+            Objective: 
+                - Verify the response when the 'description' field is missing.
+            Acceptance Criteria:
+                - The response message should be: "Incomplete Input: No Description"
+
+        Test Case 8: Missing 'price' Field return 400 status code
+            Objective:
+                - Verify the response when the 'price' field is missing.
+            Acceptance Criteria:
+                - The endpoint should return a 400 status code.
+
+        Test Case 9: Missing 'price' Field return message
+            Objective:
+                - Verify the response when the 'price' field is missing.
+            Acceptance Criteria:
+                - The response message should be: "Incomplete Input: No Price"
+
+        Test Case 10: Invalid Price
+            Objective: 
+                - Verify the response when the price is less than 100.
+            Acceptance Criteria:
+                - The endpoint should return a specific message: "Invalid Input: Price cannot be lower than 100"
+
+        Test Case 11: Duplicate Name
+            Objective: 
+                - Verify the response when a duplicate name is found.
+            Acceptance Criteria:
+                - The endpoint should return a specific message: "Duplicate Found."
+
+    Updating Data
+
+        Test Case 12: Missing 'name' Field returns 400
+            Objective: 
+                - Verify the response when the 'name' field is missing in the update request.
+            Acceptance Criteria:
+                - The endpoint should return a 400 status code.
+
+        Test Case 13: Missing 'description' Field returns 400
+            Objective: 
+                - Verify the response when the 'description' field is missing in the update request.
+            Acceptance Criteria:
+                - The endpoint should return a 400 status code.
+
+        Test Case 14: Missing 'price' Field returns 400
+            Objective: 
+                - Verify the response when the 'price' field is missing in the update request.
+            Acceptance Criteria:
+                - The endpoint should return a 400 status code.
+
+        Test Case 15: Successful Update with Complete Input
+            Objective: 
+                - Verify that data can be updated with complete input.
+            Acceptance Criteria:
+                - The endpoint should return a 200 status code.
+
+    Deleting Data
+
+        Test Case 16: Successful Deletion returns 200
+            Objective: 
+                - Verify that data can be deleted successfully.
+            Acceptance Criteria:
+                - The endpoint should return a 200 status code.
+
+        Test Case 17: Response After Deletion returns an array
+        Objective
+            - Verify that the response after successful deletion is correct.
+        Acceptance Criteria:
+            - The response body should be an array.
+
+4. Test Environment
+        Environment:
+            Use a development environment with appropriate tools for JS unit testing:
+               - Mocha
+               - Chai
+
+5. Execution and Reporting
+        Execution:
+            - Execute test cases using the Mocha automated testing framework.
+        Reporting:
+            - Document test results, including pass/fail status, using Mocha Reporter.
+6. Schedule
+    - Timeline:
+        - Complete unit testing within the development phase, parallel to coding activities.

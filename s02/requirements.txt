@@ -1,0 +1,112 @@
+Requirements Analysis For Simple API
+
+1. Project Overview
+
+    Purpose: 
+        The purpose of the application is to provide an API with CRUD routes and features.
+
+
+2. Functional Requirements
+
+    Description: 
+        - The ExpressJS API should include routes and controllers for:
+            - retrieve data
+            - add data
+            - update data
+            - delete data
+
+3. Technical Requirements
+
+    Description: 
+        - The application should be developed using Node.js and ExpressJS with the following dependencies:
+            - "express": "^4.18.2"
+            - "nodemon": "^3.0.2"
+
+4. Acceptance Criteria
+
+    Data Retrievable
+    - The application should have a route for data retrievable
+        Acceptance Criteria:
+            - The endpoint should return a 200 status code.
+            - The response body should be an array.
+
+
+    Adding Data
+
+        Successful Request with Complete Input
+            - The application should allow adding data with complete input.
+                - Acceptance Criteria:
+                    - The endpoint should return a 201 status code.
+
+        Failed Request with Missing 'name' Field
+            The application should handle requests missing the 'name' field.
+                - Acceptance Criteria:
+                    - The endpoint should return a 400 status code.
+                    - The request should include the following JSON body:
+                    - The response message should be: "Incomplete Input: No Name"
+
+        Failed Request with Missing 'description' Field
+            The application should handle requests missing the 'description' field.
+                - Acceptance Criteria:
+                    - The endpoint should return a 400 status code.
+                    - The response message should be: "Incomplete Input: No Description"
+
+        Failed Request with Missing 'price' Field
+            The application should handle requests missing the 'price' field.
+                - Acceptance Criteria:
+                    - The endpoint should return a 400 status code.
+                    - The response message should be: "Incomplete Input: No Price"
+
+        Duplicate Name
+            The application should handle duplicate names in the data.
+            Acceptance Criteria:
+               - The endpoint should return a specific message when a duplicate name is found.
+               - The response message should be: "Duplicate Found."
+
+        Invalid Price
+            The application should validate the price input.
+            Acceptance Criteria:
+                - The endpoint should return a specific message when the price is less than 100.
+                - The response message should be: "Invalid Input: Price cannot be lower than 100"
+
+    Updating Data
+
+        Failed Request with Missing 'name' Field
+            The application should handle requests to update data missing the 'name' field.
+                - Acceptance Criteria:
+                    - The endpoint should return a 400 status code.
+
+        Failed Request with Missing 'description' Field
+            The application should handle requests to update data missing the 'description' field.
+                - Acceptance Criteria:
+                    - The endpoint should return a 400 status code.
+                    - Failed Request with Missing 'price' Field
+
+        Failed Request with Missing 'price' Field
+            The application should handle requests to update data missing the 'price' field.
+                - Acceptance Criteria:
+                    - The endpoint should return a 400 status code.
+
+        Successful Request with Complete Input
+            The application should allow updating data with complete input.
+                - Acceptance Criteria:
+                    - The endpoint should return a 200 status code.
+
+    Deleting Data
+
+        Successful Deletion
+            The application should allow deleting data.
+                - Acceptance Criteria:
+                    - The endpoint should return a 200 status code.
+
+        Response After Deletion
+            The application should return an array after successful deletion.
+                - Acceptance Criteria:
+                    - The endpoint should return a 200 status code.
+                    - The response body should be an array.
+
+
+5. Constraints and Assumptions:
+
+    - The application assumes that users will input data as a request via an interface such as a webpage. 
+    - It is constrained by the development timeline and budget.
