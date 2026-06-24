@@ -1,0 +1,41 @@
+Requirements Analysis for Landing Page UI Test Suite
+
+1. Project Overview
+
+    Purpose:
+    - The purpose of the test suite is to verify the visual appearance and styling of the landing page UI elements.
+
+2. Functional Requirements
+
+    - The test suite should cover various CSS properties and styles of key elements on the landing page.
+
+3. Technical Requirements
+
+    - Dependencies:
+        - `selenium-webdriver`: Used for browser automation.
+        - `selenium-webdriver/firefox`: Provides Firefox-specific configurations for Selenium WebDriver.
+        - `chai`: Assertion library for test assertions.
+        - `fs`: Node.js file system module for reading activity data from JSON.
+    - Development Environment:
+        - Node.js environment for running JavaScript code.
+        - Mocha framework for organizing and executing tests.
+
+4. Acceptance Criteria
+
+    - The test suite should accurately validate the following properties of landing page elements:
+        1. Background color of the body is "rgb(255, 240, 245)".
+        2. Display property of the main element is "flex".
+        3. Justify-content property of the main element is "center".
+        4. Align-items property of the main element is "center".
+        5. Font family of the body includes "Roboto".
+        6. Font family of h1 elements includes "Kalnia".
+        7. Font family of h3 elements includes "Kalnia".
+        8. Height of the image element is at least 500 pixels.
+        9. Width of the image element is at least 300 pixels.
+        10. Width of the section element is at least 400 pixels.
+
+5. Constraints and Assumptions
+
+    - The test suite assumes that the landing page URL is provided via a JSON file (`activity.json`).
+    - It is constrained by the availability of the landing page for automated testing and the capabilities of Selenium WebDriver for CSS property validation.
+    - Assumption: The landing page structure remains consistent during testing.

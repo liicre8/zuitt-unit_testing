@@ -1,0 +1,98 @@
+Test Plan for Landing Page UI
+
+1. Test Objectives and Scope
+
+    - Objective:
+        - To validate the visual appearance and behavior of the landing page UI elements.
+    - Scope:
+        - The test plan covers functional testing of the landing page UI elements based on provided specifications and requirements.
+
+2. Testing Approach:
+
+        - Black-box testing approach will be employed to focus on the external behavior of the landing page without examining its internal structure.
+
+3. Test Cases
+
+    1. Background Color Verification
+    
+        - Objective:
+            - Ensure the background color of the landing page body matches the specified value.
+        - Test Steps:
+            1. Open the landing page URL.
+            2. Inspect the background color of the body element.
+        - Expected Result:
+            - The background color of the body should match the specified RGB value.
+    
+    2. Main Element Display Property
+    
+        - Objective:
+            - Validate the display property of the main element.
+        - Test Steps:
+            1. Open the landing page URL.
+            2. Inspect the display property of the main element.
+        - Expected Result:
+            - The main element should have a display property set to "flex".
+    
+    3. Main Element Alignment Properties
+    
+        - Objective:
+            - Verify the alignment properties (justify-content and align-items) of the main element.
+        - Test Steps:
+            1. Open the landing page URL.
+            2. Inspect the justify-content and align-items properties of the main element.
+        - Expected Result:
+            - The main element should have justify-content set to "center" and align-items set to "center".
+    
+    4. Font Families Verification
+    
+        - Objective:
+            - Confirm the presence of specified font families for body, h1, and h3 elements.
+        - Test Steps:
+            1. Open the landing page URL.
+            2. Inspect the font-family properties of body, h1, and h3 elements.
+        - Expected Result:
+            - The font family should include "Roboto" for the body and "Kalnia" for h1 and h3 elements.
+    
+    5. Image Element Dimensions
+    
+        - Objective:
+            - Ensure the image element meets the specified height and width requirements.
+        - Test Steps:
+            1. Open the landing page URL.
+            2. Measure the height and width of the image element.
+        - Expected Result:
+            - The height should be at least 500 pixels, and the width should be at least 300 pixels.
+    
+    6. Section Element Width
+    
+        - Objective:
+            - Validate the minimum width of the section element.
+        - Test Steps:
+            1. Open the landing page URL.
+            2. Measure the width of the section element.
+        - Expected Result:
+            - The width of the section element should be at least 400 pixels.
+
+4. Test Environment
+
+        Environment:
+        - Use a development environment with appropriate tools for automated UI testing:
+            - Selenium WebDriver
+            - Mocha
+            - Chai
+            - Node.js
+    
+5. Execution and Reporting
+
+    - Execution:
+        - Execute test cases manually by navigating to the landing page URL and inspecting UI elements.
+    - Reporting:
+        - Document test results, including pass/fail status and any deviations from expected behavior.
+        - Use a standardized reporting format to communicate test findings effectively.
+
+6. Schedule
+
+    - Timeline:
+        - Complete manual testing of the landing page UI within the designated testing phase.
+        - Perform testing iteratively, incorporating feedback and addressing issues as they arise.
+

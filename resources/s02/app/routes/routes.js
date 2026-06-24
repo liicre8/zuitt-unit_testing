@@ -6,4 +6,7 @@ router.get('/getData',getData);
 router.post('/addData',addData);
 router.put('/updateData/:index',updateData);
 
+//Activity Solution
+router.delete('/deleteData',deleteData);
+
 module.exports = router;
